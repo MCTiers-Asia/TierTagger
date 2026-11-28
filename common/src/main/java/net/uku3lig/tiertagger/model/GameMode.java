@@ -93,6 +93,7 @@ public record GameMode(String id, String title) {
             case "vanilla" -> Pair.of('\uE828', TextColor.fromLegacyFormat(ChatFormatting.LIGHT_PURPLE));
             case "spearmace" -> Pair.of('\uE829', TextColor.fromRgb(0x997DAD));
             case "diasmp" -> Pair.of('\uE830', TextColor.fromRgb(0x42D6D0));
+            case "cart" -> Pair.of('\uE831', TextColor.fromRgb(0xD9443A));
             default -> Pair.of('•', TextColor.fromLegacyFormat(ChatFormatting.WHITE));
         };
     }
