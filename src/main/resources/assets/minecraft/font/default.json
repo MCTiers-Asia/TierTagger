@@ -223,6 +223,13 @@
       "ascent": 8,
       "height": 8,
       "chars": ["\uE830"]
+    },
+    {
+      "type": "bitmap",
+      "file": "tier-tagger:mctiers_asia/cart.png",
+      "ascent": 8,
+      "height": 8,
+      "chars": ["\uE831"]
     }
   ]
 }
